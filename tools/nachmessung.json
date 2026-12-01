@@ -1,0 +1,835 @@
+{
+ "presets": {
+  "Kranwerte: drei Regeln, zwei Ergebnisse": {
+   "exakt": true,
+   "lauf": true,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 16.163118615833334,
+     "neu": 15.787757253333332,
+     "gleich": 21.005060840833334
+    },
+    "gleich_mehr_lauf": 29.956732608871974,
+    "verschieden": {
+     "fortsetzen-neu": 14524,
+     "neu-gleich": 16469,
+     "fortsetzen-gleich": 16613
+    },
+    "bestand_gleich": [
+     5.830703823011895,
+     9.260241634983513
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     13.777777777777793,
+     0.8000000000000002
+    ],
+    "neu": [
+     "ok",
+     13.777777777778478,
+     0.8000000000000019
+    ],
+    "gleich": [
+     "ok",
+     18.42495894909594,
+     0.8275862068965532
+    ]
+   }
+  },
+  "Feste Dauer: neu ist gleich": {
+   "exakt": true,
+   "lauf": true,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 10.591636312499999,
+     "neu": 11.000089479166666,
+     "gleich": 11.000089479166666
+    },
+    "gleich_mehr_lauf": 3.856374545117469,
+    "verschieden": {
+     "fortsetzen-neu": 14598,
+     "neu-gleich": 0,
+     "fortsetzen-gleich": 14598
+    },
+    "bestand_gleich": [
+     3.3887559867821584,
+     4.487641117136751
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     9.333333333333341,
+     0.8000000000000002
+    ],
+    "neu": [
+     "ok",
+     10.63705254207088,
+     0.8134827243257786
+    ],
+    "gleich": [
+     "ok",
+     10.637052542071551,
+     0.8134827243257783
+    ]
+   }
+  },
+  "Gleichverteilt: alle drei verschieden": {
+   "exakt": true,
+   "lauf": true,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 11.405888469999999,
+     "neu": 12.214705390833334,
+     "gleich": 11.694028969166666
+    },
+    "gleich_mehr_lauf": 2.5262433516208826,
+    "verschieden": {
+     "fortsetzen-neu": 14611,
+     "neu-gleich": 13946,
+     "fortsetzen-gleich": 14735
+    },
+    "bestand_gleich": [
+     3.58811012304747,
+     4.808836588032321
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     9.703703703703711,
+     0.8000000000000002
+    ],
+    "neu": [
+     "ok",
+     10.930345930275639,
+     0.8123339892050739
+    ],
+    "gleich": [
+     "ok",
+     11.194444744216328,
+     0.814631512629404
+    ]
+   }
+  },
+  "Viele kurze Ausfälle: gleiche Dauer überlastet": {
+   "exakt": true,
+   "lauf": true,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 12.600404625,
+     "neu": 12.084328245833333,
+     "gleich": 1154.4658255008333
+    },
+    "gleich_mehr_lauf": 9062.132962066156,
+    "verschieden": {
+     "fortsetzen-neu": 18857,
+     "neu-gleich": 21980,
+     "fortsetzen-gleich": 21981
+    },
+    "bestand_gleich": [
+     174.53820380991039,
+     552.9188430082313
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     11.51111111111112,
+     0.8000000000000002
+    ],
+    "neu": [
+     "ok",
+     11.511111111111116,
+     0.8000000000000002
+    ],
+    "gleich": [
+     "ueberlastet",
+     null,
+     1.0285714285714287
+    ]
+   }
+  },
+  "Wenige lange Ausfälle: Abstand unter 6 %": {
+   "exakt": true,
+   "lauf": null,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 40.94206575583333,
+     "neu": 41.40652484666666,
+     "gleich": 44.431763410833334
+    },
+    "gleich_mehr_lauf": 8.523501661619992,
+    "verschieden": {
+     "fortsetzen-neu": 8512,
+     "neu-gleich": 9834,
+     "fortsetzen-gleich": 9739
+    },
+    "bestand_gleich": [
+     14.024795189516773,
+     16.404901411038427
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     35.11111111111115,
+     0.8000000000000002
+    ],
+    "neu": [
+     "ok",
+     35.11111111114878,
+     0.800000000000013
+    ],
+    "gleich": [
+     "ok",
+     36.75044989683823,
+     0.8029739776951457
+    ]
+   }
+  },
+  "Fast volle Last (95 %)": {
+   "exakt": true,
+   "lauf": true,
+   "werte": {
+    "durchlauf_lauf": {
+     "fortsetzen": 78.30586561916667,
+     "neu": 79.2319566825,
+     "gleich": 279.929693765
+    },
+    "gleich_mehr_lauf": 257.4824076735352,
+    "verschieden": {
+     "fortsetzen-neu": 20234,
+     "neu-gleich": 21402,
+     "fortsetzen-gleich": 21397
+    },
+    "bestand_gleich": [
+     40.195505534684415,
+     183.1271469216024
+    ],
+    "gesamt": 22000
+   },
+   "exakte_werte": {
+    "fortsetzen": [
+     "ok",
+     57.1111111111112,
+     0.9500000000000001
+    ],
+    "neu": [
+     "ok",
+     57.11111111111616,
+     0.9500000000000021
+    ],
+    "gleich": [
+     "ok",
+     193.79638752053071,
+     0.9827586206896568
+    ]
+   }
+  }
+ },
+ "seeds": {
+  "Kranwerte: drei Regeln, zwei Ergebnisse": {
+   "erfuellt": 200,
+   "von": 200,
+   "gleich_mehr": [
+    19.490737878257814,
+    33.25237961913524,
+    67.71313744740672
+   ],
+   "gleich_negativ": 0,
+   "bestand_faktor": [
+    0.553893938316274,
+    1.00503695996148,
+    1.6512157956906128
+   ],
+   "bestand_ab_2": 0,
+   "spanne": {
+    "fortsetzen": [
+     11.2065548575,
+     17.073028734166666
+    ],
+    "neu": [
+     11.09291475,
+     17.270691581666668
+    ],
+    "gleich": [
+     14.560314980833333,
+     24.647510288333333
+    ]
+   }
+  },
+  "Feste Dauer: neu ist gleich": {
+   "erfuellt": 200,
+   "von": 200,
+   "gleich_mehr": [
+    -2.387995886011507,
+    13.96080581629664,
+    31.864835659431677
+   ],
+   "gleich_negativ": 1,
+   "bestand_faktor": [
+    0.6595221518961064,
+    0.9882300029806035,
+    1.5972236212243573
+   ],
+   "bestand_ab_2": 0,
+   "spanne": {
+    "fortsetzen": [
+     7.838023,
+     11.221860626666667
+    ],
+    "neu": [
+     8.1734239375,
+     13.323144553333332
+    ],
+    "gleich": [
+     8.1734239375,
+     13.323144553333332
+    ]
+   }
+  },
+  "Gleichverteilt: alle drei verschieden": {
+   "erfuellt": 200,
+   "von": 200,
+   "gleich_mehr": [
+    2.221615695683976,
+    15.10536947359813,
+    36.28996685967611
+   ],
+   "gleich_negativ": 0,
+   "bestand_faktor": [
+    0.6626149872246523,
+    0.9991705807029161,
+    1.457820691875627
+   ],
+   "bestand_ab_2": 0,
+   "spanne": {
+    "fortsetzen": [
+     8.082411393333333,
+     11.400090468333334
+    ],
+    "neu": [
+     8.304207225833334,
+     13.701574981666667
+    ],
+    "gleich": [
+     8.5534476575,
+     13.680003745833334
+    ]
+   }
+  },
+  "Viele kurze Ausfälle: gleiche Dauer überlastet": {
+   "erfuellt": 150,
+   "von": 200,
+   "gleich_mehr": [
+    2050.4820353797727,
+    9513.164247119985,
+    21752.159863195542
+   ],
+   "gleich_negativ": 0,
+   "bestand_faktor": [
+    0.6495333445273695,
+    2.5805400630473154,
+    7.866353350415704
+   ],
+   "bestand_ab_2": 150,
+   "spanne": {
+    "fortsetzen": [
+     9.768520906666666,
+     14.540831246666666
+    ],
+    "neu": [
+     9.751590293333335,
+     13.707980984166666
+    ],
+    "gleich": [
+     214.05281024083334,
+     2662.7450982666664
+    ]
+   }
+  },
+  "Wenige lange Ausfälle: Abstand unter 6 %": {
+   "erfuellt": null,
+   "von": 200,
+   "gleich_mehr": [
+    -8.142208970742349,
+    4.1519634608080285,
+    18.509807857278048
+   ],
+   "gleich_negativ": 27,
+   "bestand_faktor": [
+    0.16663374337085438,
+    1.050613542513707,
+    4.175804641848972
+   ],
+   "bestand_ab_2": 20,
+   "spanne": {
+    "fortsetzen": [
+     18.570669355,
+     84.18158586333334
+    ],
+    "neu": [
+     18.780056102499998,
+     85.83818332749999
+    ],
+    "gleich": [
+     18.217927003333333,
+     91.03199469916667
+    ]
+   }
+  },
+  "Fast volle Last (95 %)": {
+   "erfuellt": 200,
+   "von": 200,
+   "gleich_mehr": [
+    52.61918514931099,
+    147.9279214275207,
+    595.8355040523579
+   ],
+   "gleich_negativ": 0,
+   "bestand_faktor": [
+    0.22815650533270249,
+    1.1829132840684253,
+    6.50295582902349
+   ],
+   "bestand_ab_2": 43,
+   "spanne": {
+    "fortsetzen": [
+     28.563446615833335,
+     122.18314403666666
+    ],
+    "neu": [
+     29.691574579166666,
+     133.36441362
+    ],
+    "gleich": [
+     48.769690394166666,
+     612.7478311958333
+    ]
+   }
+  }
+ },
+ "simulation": {
+  "meta": {
+   "laeufe": 24,
+   "gezaehlt": 200000,
+   "vorlauf": 20000,
+   "erster_seed": 80001
+  },
+  "zeilen": [
+   {
+    "art": "exp",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "fortsetzen",
+    "exakt": 11.51111111111112,
+    "mittel": 11.472119210135418,
+    "se": 0.053009382844372795,
+    "abstand": -0.7355660240409957,
+    "erster_lauf": 11.430989335749999
+   },
+   {
+    "art": "exp",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "neu",
+    "exakt": 11.511111111111116,
+    "mittel": 11.52608093798264,
+    "se": 0.04593009919450387,
+    "abstand": 0.32592629090847625,
+    "erster_lauf": 11.3317453555
+   },
+   {
+    "art": "exp",
+    "reparatur": 60.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "fortsetzen",
+    "exakt": 35.11111111111115,
+    "mittel": 36.386251891916665,
+    "se": 0.6959586499523294,
+    "abstand": 1.832207676264757,
+    "erster_lauf": 34.76012443091667
+   },
+   {
+    "art": "exp",
+    "reparatur": 60.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "neu",
+    "exakt": 35.11111111114878,
+    "mittel": 36.38030865977083,
+    "se": 0.7118635248211984,
+    "abstand": 1.7829225748584916,
+    "erster_lauf": 34.86126639366667
+   },
+   {
+    "art": "exp",
+    "reparatur": 60.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "gleich",
+    "exakt": 36.75044989683823,
+    "mittel": 38.290730514548606,
+    "se": 0.7934332350684348,
+    "abstand": 1.9412857309632718,
+    "erster_lauf": 37.26125818308333
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 90,
+    "last": 95,
+    "regel": "fortsetzen",
+    "exakt": 57.1111111111112,
+    "mittel": 56.46406936622222,
+    "se": 1.157727711126836,
+    "abstand": -0.5588893991828214,
+    "erster_lauf": 53.134079809000006
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 90,
+    "last": 95,
+    "regel": "neu",
+    "exakt": 57.11111111111616,
+    "mittel": 56.056697238420135,
+    "se": 0.9868664251989222,
+    "abstand": -1.0684463933236825,
+    "erster_lauf": 53.185988295
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 90,
+    "last": 95,
+    "regel": "gleich",
+    "exakt": 193.79638752053071,
+    "mittel": 179.0055793605729,
+    "se": 8.28723652222477,
+    "abstand": -1.7847696418814294,
+    "erster_lauf": 129.37792083933334
+   },
+   {
+    "art": "exp",
+    "reparatur": 2.0,
+    "verfuegbarkeit": 90,
+    "last": 50,
+    "regel": "fortsetzen",
+    "exakt": 4.644444444444445,
+    "mittel": 4.643495679767361,
+    "se": 0.0071875757396287245,
+    "abstand": -0.13200065104741573,
+    "erster_lauf": 4.633043790666667
+   },
+   {
+    "art": "exp",
+    "reparatur": 2.0,
+    "verfuegbarkeit": 90,
+    "last": 50,
+    "regel": "neu",
+    "exakt": 4.644444444444455,
+    "mittel": 4.653078970017361,
+    "se": 0.0070107507076630805,
+    "abstand": 1.2316121244289628,
+    "erster_lauf": 4.6142982825
+   },
+   {
+    "art": "exp",
+    "reparatur": 2.0,
+    "verfuegbarkeit": 90,
+    "last": 50,
+    "regel": "gleich",
+    "exakt": 7.211224489795922,
+    "mittel": 7.1828077247361115,
+    "se": 0.020334608192825444,
+    "abstand": -1.3974582047681798,
+    "erster_lauf": 7.017884402333332
+   },
+   {
+    "art": "erlang",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "fortsetzen",
+    "exakt": 8.177777777777784,
+    "mittel": 8.147090355024305,
+    "se": 0.02446372459806024,
+    "abstand": -1.2544051757315828,
+    "erster_lauf": 8.084088692833333
+   },
+   {
+    "art": "erlang",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "neu",
+    "exakt": 14.18565603611479,
+    "mittel": 14.062926714340279,
+    "se": 0.06797738178566914,
+    "abstand": -1.8054434953301515,
+    "erster_lauf": 13.966429636500003
+   },
+   {
+    "art": "erlang",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 90,
+    "last": 80,
+    "regel": "gleich",
+    "exakt": 29.19684367882636,
+    "mittel": 28.450914213104166,
+    "se": 0.30395857724632847,
+    "abstand": -2.454049734275776,
+    "erster_lauf": 27.611853093833336
+   },
+   {
+    "art": "uni",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 80,
+    "last": 50,
+    "regel": "fortsetzen",
+    "exakt": 4.054166666666666,
+    "mittel": 4.054055511472222,
+    "se": 0.0030393246098834154,
+    "abstand": -0.036572333893826074,
+    "erster_lauf": 4.04588639
+   },
+   {
+    "art": "uni",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 80,
+    "last": 50,
+    "regel": "neu",
+    "exakt": 7.285464501625313,
+    "mittel": 7.274551407104166,
+    "se": 0.009716769318514985,
+    "abstand": -1.123119646398553,
+    "erster_lauf": 7.1856884245
+   },
+   {
+    "art": "uni",
+    "reparatur": 1.0,
+    "verfuegbarkeit": 80,
+    "last": 50,
+    "regel": "gleich",
+    "exakt": 8.81448416283378,
+    "mittel": 8.80745268514236,
+    "se": 0.022964306663263993,
+    "abstand": -0.30619159526677386,
+    "erster_lauf": 8.701776444333333
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 80,
+    "last": 80,
+    "regel": "fortsetzen",
+    "exakt": 17.83333333333335,
+    "mittel": 17.72236401084375,
+    "se": 0.10593176245746305,
+    "abstand": -1.0475547646453842,
+    "erster_lauf": 17.399075278083334
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 80,
+    "last": 80,
+    "regel": "neu",
+    "exakt": 17.833333333333385,
+    "mittel": 17.7901412026875,
+    "se": 0.12100237842571919,
+    "abstand": -0.35695274099425583,
+    "erster_lauf": 17.350582190083333
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 80,
+    "last": 80,
+    "regel": "gleich",
+    "exakt": 35.04525702172785,
+    "mittel": 34.197995484163194,
+    "se": 0.31127893885777924,
+    "abstand": -2.7218723524104607,
+    "erster_lauf": 35.60595040416667
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 99,
+    "last": 80,
+    "regel": "fortsetzen",
+    "exakt": 10.367676767676773,
+    "mittel": 10.318587312902777,
+    "se": 0.04829815623379678,
+    "abstand": -1.0163836179660648,
+    "erster_lauf": 10.430599207666667
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 99,
+    "last": 80,
+    "regel": "neu",
+    "exakt": 10.367676767537814,
+    "mittel": 10.316525912871528,
+    "se": 0.046878633355260366,
+    "abstand": -1.091133657388206,
+    "erster_lauf": 10.430302069666668
+   },
+   {
+    "art": "exp",
+    "reparatur": 6.666666666666667,
+    "verfuegbarkeit": 99,
+    "last": 80,
+    "regel": "gleich",
+    "exakt": 10.659663505409203,
+    "mittel": 10.625957597541666,
+    "se": 0.057169071307762435,
+    "abstand": -0.5895829177648443,
+    "erster_lauf": 10.70154610025
+   }
+  ]
+ },
+ "raster": {
+  "zahl": {
+   "zellen": 88320,
+   "ok": 86541,
+   "ueberlastet": 1779,
+   "unendlich": 0,
+   "ok_ohne_e4": 135,
+   "ok_ohne_e3": 48
+  },
+  "ohne_e4_arten": [
+   [
+    "exp",
+    "gleich"
+   ]
+  ],
+  "ohne_e4_reparaturen": [
+   1.0,
+   2.0
+  ],
+  "ohne_e4_verfuegbarkeit": [
+   80,
+   88
+  ],
+  "ohne_e4_last": [
+   50,
+   74
+  ],
+  "monoton": {
+   "fortsetzen": {
+    "exp": [
+     920,
+     920
+    ],
+    "fest": [
+     920,
+     920
+    ],
+    "uni": [
+     920,
+     920
+    ],
+    "erlang": [
+     920,
+     920
+    ]
+   },
+   "neu": {
+    "exp": [
+     920,
+     920
+    ],
+    "fest": [
+     0,
+     920
+    ],
+    "uni": [
+     0,
+     920
+    ],
+    "erlang": [
+     0,
+     920
+    ]
+   },
+   "gleich": {
+    "exp": [
+     0,
+     920
+    ],
+    "fest": [
+     0,
+     920
+    ],
+    "uni": [
+     0,
+     920
+    ],
+    "erlang": [
+     0,
+     920
+    ]
+   }
+  },
+  "kleinster_wert_bei_kuerzester": {
+   "fortsetzen": {
+    "exp": 920,
+    "fest": 920,
+    "uni": 920,
+    "erlang": 920
+   },
+   "neu": {
+    "exp": 920,
+    "fest": 0,
+    "uni": 0,
+    "erlang": 0
+   },
+   "gleich": {
+    "exp": 0,
+    "fest": 0,
+    "uni": 0,
+    "erlang": 0
+   }
+  },
+  "groesste_auslastung_fortsetzen": 0.9500000000000001
+ },
+ "zeiten": {
+  "rechner": "Windows AMD64, Python 3.14.6",
+  "analyse_standard": 0.025,
+  "streifen_standard": 0.036,
+  "gegenprobe_standard": 0.236,
+  "einzellaeufe_standard": 0.572,
+  "lognormal_standard": 0.968,
+  "kurven_standard": 0.002,
+  "uhr_standard": 0.105,
+  "analyse_schlimm_exp": 0.312,
+  "streifen_schlimm_exp": 0.11,
+  "gegenprobe_schlimm_exp": 1.385,
+  "einzellaeufe_schlimm_exp": 6.728,
+  "lognormal_schlimm_exp": 1.682,
+  "kurven_schlimm_exp": 0.002,
+  "uhr_schlimm_exp": 0.331,
+  "analyse_schlimm_erlang": 0.319,
+  "streifen_schlimm_erlang": 0.083,
+  "gegenprobe_schlimm_erlang": 1.306,
+  "einzellaeufe_schlimm_erlang": 7.41,
+  "lognormal_schlimm_erlang": 1.585,
+  "kurven_schlimm_erlang": 0.003,
+  "uhr_schlimm_erlang": 0.33
+ }
+}
