@@ -588,9 +588,8 @@ $mb < 2$ je Minute; bei exponentieller Dauer mit Rate $a = 0{,}5$ je Minute für
 
 Die mittlere Durchlaufzeit braucht $E[C^2]$. Damit der Durchschnitt eines langen Laufs die übliche Streuung der Größenordnung $1/\\sqrt{n}$ hat, braucht
 es in dieser Warteschlange $E[C^4]$: In einer stationären GI/G/1 mit endlicher Varianz der Wartezeit ist die Summe der seriellen Korrelationen der
-Wartezeiten genau dann endlich, wenn das vierte Moment der Bedienungsdauer endlich ist (Daley 1968, unten; von der Arbeit ist nur die Seite mit der
-Kurzfassung eingesehen, die Aussage zum vierten Moment steht hier nach Sekundärquellen: EURANDOM-Bericht 2005-061 und W. Whitt zu schweren Tails,
-dort nur die betreffenden Stellen).
+Wartezeiten genau dann endlich, wenn das vierte Moment der Bedienungsdauer endlich ist (Daley 1968, unten, Satz 2; Voraussetzung dort: endliches
+drittes Moment der Bedienungsdauer).
 
 **Kalenderuhr** (exponentielle Reparatur, Fortsetzen): Wer einen leeren Kran trifft, findet ihn mit Wahrscheinlichkeit $b/(\\lambda + b + 1/r)$ in Reparatur.
 Das ist eine M/G/1-Schlange mit besonderer erster Bedienung, und es folgt
@@ -604,7 +603,7 @@ Die Formel ist hier elementar hergeleitet und in den Tests gegen die Markov-Kett
 **Literatur:** Asmussen, Fiorini, Lipsky, Rolski, Sheahan: *Asymptotic Behavior of Total Times For Jobs That Must Start Over If a Failure Occurs*,
 [arXiv:0706.0403](https://arxiv.org/abs/0706.0403): Beim Neubeginn mit gleicher Dauer und unbeschränkter Dauer ist die Gesamtzeit immer heavy-tailed.
 Daley, D. J. (1968): The serial correlation coefficients of waiting times in a stationary single server queue. *Journal of the Australian Mathematical
-Society* 8, 683–699. Die Aussage zum Mittel bei lognormaler Dauer folgt aus der Formel oben. Pollaczek-Chintschin mit Fertigstellungsdauer ist
+Society* 8, 683–699: Satz 2 gibt die Bedingung mit dem vierten Moment. Die Aussage zum Mittel bei lognormaler Dauer folgt aus der Formel oben. Pollaczek-Chintschin mit Fertigstellungsdauer ist
 Lehrbuchstoff.
 """
     )

@@ -35,7 +35,7 @@ Alle Werte sind **Annahmen**, an keinem Betrieb gemessen.
 - **Ereignisliste** mit je einem Handler für Ankunft, Fertig, Ausfall und Reparaturende; die Unterbrechungsregel und die Frage, wann die Ausfalluhr läuft, sind je eine eigene Funktion (`uuh_regeln.py`). Sie schreibt die Zeitstreifen und rechnet die Kalenderuhr.
 - **Störungsweise Rechnung** ohne Ereignisliste für die Zahlen der App: Beim Fortsetzen wird jede Störung dem Auftrag zugeordnet, in dessen Arbeit sie fällt; bei den Neubeginn-Regeln wird nur am getroffenen Auftrag Versuch für Versuch gerechnet; dann die Lindley-Rekursion. Gleichheit mit der Ereignisliste je Auftrag prüfen die Tests und die Gegenprobe in der App.
 - **Exakt:** Momente der Fertigstellungsdauer C (erster Beginn bis fertig) je Regel und Pollaczek-Chintschin; Markov-Ketten für die Kalenderuhr und für zwei Stationen. Formeln im 📐-Ausklapper der App.
-- **Existenzgrenzen:** Bei gleicher Dauer ist E[C^k] genau dann endlich, wenn E[e^{k b S}] endlich ist. Die mittlere Durchlaufzeit braucht E[C^2]. Damit der Durchschnitt eines langen Laufs die übliche Streuung der Größenordnung 1/√n hat, braucht es E[C^4]: In einer stationären GI/G/1 mit endlicher Varianz der Wartezeit ist die Summe der seriellen Korrelationen der Wartezeiten genau dann endlich, wenn das vierte Moment der Bedienungsdauer endlich ist (Daley 1968; von der Arbeit ist nur die Seite mit der Kurzfassung eingesehen, die Aussage zum vierten Moment steht hier nach Sekundärquellen, dem EURANDOM-Bericht 2005-061 und einem Text von W. Whitt zu schweren Tails, dort nur die betreffenden Stellen).
+- **Existenzgrenzen:** Bei gleicher Dauer ist E[C^k] genau dann endlich, wenn E[e^{k b S}] endlich ist. Die mittlere Durchlaufzeit braucht E[C^2]. Damit der Durchschnitt eines langen Laufs die übliche Streuung der Größenordnung 1/√n hat, braucht es E[C^4]: In einer stationären GI/G/1 mit endlicher Varianz der Wartezeit ist die Summe der seriellen Korrelationen der Wartezeiten genau dann endlich, wenn das vierte Moment der Bedienungsdauer endlich ist (Daley 1968, Journal of the Australian Mathematical Society 8, 683–699, Satz 2; Voraussetzung dort: endliches drittes Moment der Bedienungsdauer).
 
 ## Befunde (gerechnet und gemessen)
 
@@ -155,7 +155,7 @@ Das Kriterium des vierten Presets ist **schwach**: Mit 102,9 % wächst die Schla
 - Die Kalenderuhr ist nur für exponentielle Dauer und Fortsetzen verglichen; die Zwei-Stationen-Kette nur für exponentielle Zeiten.
 - Die Aussage „Mittel unendlich“ bei lognormaler Dauer gilt dem Modell mit unbeschränkter Dauer.
 - Ein einzelner Lauf streut stark, besonders bei hoher Last und langen Reparaturen.
-- Die Aussage zum vierten Moment stützt sich auf Literatur, die hier nur aus Trefferangaben bekannt ist; sie ist nicht selbst nachgerechnet.
+- Die Aussage zum vierten Moment ist Satz 2 von Daley (1968); der Satz ist gelesen, aber hier nicht selbst nachgerechnet oder nachgemessen.
 - Rechenzeit: Der Hauptlauf aller drei Regeln braucht höchstens einige Zehntelsekunden; die Experimente „Ein Lauf täuscht“, „lognormal“ und die Gegenprobe rechnen beim ersten Aufruf mit. Am Reglerrand (kurze Reparaturen, 80 % Verfügbarkeit, 95 % Last, 50 000 Aufträge) kann ein Seitenaufbau rund 10 s dauern (auf dem Entwicklungsrechner).
 
 ## Verifikation
